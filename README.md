@@ -1,12 +1,8 @@
-# 📚 DocMind 智档 | 私有化 RAG 文档知识库（SpringBoot3 + Vue3 前后端分离）
+<img src=".github/cover.svg" width="100%" alt="DocMind — Java  /  Spring Boot  /  Vue" />
 
-![JDK](https://img.shields.io/badge/JDK-17+-orange) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-brightgreen) ![Vue](https://img.shields.io/badge/Vue-3.x-42b883) ![MySQL](https://img.shields.io/badge/MySQL-8.x-4479a1) ![Data](https://img.shields.io/badge/数据-100%25本地存储-red)
+**DocMind**　在本机检索笔记、PDF 和截图。输入一句话，查看匹配的文档、相关度和高亮段落。
 
-> 把散落在电脑各处的 MD 笔记、TXT、PDF、截图拖进来，系统自动完成 **解析 → 分块 → 向量化 → 建索引 → 自动打标签**；
-> 之后用一句自然语言，就能找到"内容在哪个文档、命中哪一段"，附带**相关度百分比 + 片段高亮**。
-> 所有数据、所有模型、所有计算都在你自己的电脑上 —— **不出内网、不调云端 API、不花一分钱**。
-
----
+[部署](#4-源码部署步骤)　·　[界面](#2-功能截图)　·　[设计](#6-核心设计决策)
 
 ## 1. 项目简介
 
